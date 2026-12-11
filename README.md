@@ -35,15 +35,16 @@ python main.py
 ```
 
 ## Gráficos
-
+O sistema também gera gráficos para mostrar as presenças dos alunos por atividade e por aluno.
+O sistema também gera gráficos para mostrar as presenças dos alunos por atividade e por aluno.
 O sistema possui uma opção de análise que gera gráficos mostrando as presenças por aluno e por atividade.
-
 Os gráficos são salvos automaticamente na pasta `graficos`.
 
 ## Objetivo
-
 O objetivo do projeto foi colocar em prática os conhecimentos aprendidos nas aulas de programação, utilizando Python e banco de dados.
+## Links
+[grafico] (https://drive.google.com/file/d/1BAxpVj_QeZa8d6zxx90occ3aii3SEPc-/view)
+[codigo] (https://drive.google.com/file/d/1TejkVU-klPM57NXbltkkMpS42wbcFZ8R/view)
 
 ## Desenvolvido por
-
-Projeto escolar de Desenvolvimento de Sistemas.
+Gustavo camargo 2º tds
